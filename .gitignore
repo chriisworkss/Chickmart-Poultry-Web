@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.runtime/
+.dev.vars*
+.env*
+!.env.example
+.cf/
+.cloudflare/
+playwright-report/
+test-results/
+*.tsbuildinfo
