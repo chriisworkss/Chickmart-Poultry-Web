@@ -695,7 +695,7 @@
                     <div class="faq__icon"><i class="uil uil-plus"></i></div>
                     <div class="question__answer">
                         <h4>How do I contact support if I have issues with the app?</h4>
-                        <p>You can reach out to our support team through the in-app help section or email us at [chickmart@support.com].</p>
+                        <p>You can reach out to our support team through the in-app help section or email us at [contact@example.invalid].</p>
                     </div>
                 </article>
 
